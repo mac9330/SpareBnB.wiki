@@ -1,7 +1,7 @@
 # Welcome to the SpareBnB wiki!
 
-* MVP List 
-* Schema
-* Sample State
+* [MVP List ](https://github.com/mac9330/SpareBnB/wiki/MVP-List)
+* [Schema](https://github.com/mac9330/SpareBnB/wiki/Schema)
+* [Sample State](https://github.com/mac9330/SpareBnB/wiki/Sample-State)
 * Frontend routes and components
 * Backend routes
