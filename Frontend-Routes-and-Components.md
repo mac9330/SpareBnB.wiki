@@ -1,46 +1,46 @@
 # Hierarchy 
-  * Root
-   * App
-     * NavBar
-     * (rendered component(s))
-     * Footer
+  * `Root`
+    * `App`
+       * `NavBar`
+       * `(rendered component(s))`
+       * `Footer`
 
 ***
 ## Routes
 
-*  **/** 
+*  **`/`**
     * landing page
 ###
 
-*  **/login** 
+*  **`/login`** 
     * create session form
 ###
 
-*  **/signup** 
+*  **`/signup`** 
     * create user form
 ###
 
-* **/spots**
+* **`/spots`**
     * spots index
 ###
 
-* **/spots/new**
+* **`/spots/new`**
     * create spots form
 ###
 
-* **/spots/:id**
+* **`/spots/:id`**
     * view spot by index
 ###
 
-* **/spots/:id/edit**
+* **`/spots/:id/edit`**
     * edit spot by index
 ###
 
-* **/spots/:id/reservation**
+* **`/spots/:id/reservation`**
     * spot reservation form
 ###
 
-* **/spots/:id/review**
+* **`/spots/:id/review`**
     * spot review form
 ###
 
