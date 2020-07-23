@@ -20,7 +20,7 @@
 |Column Name  |Data type|Details
 |-------------|---------|-------
 |id           | integer | not null, primary key 
-|host_id      | integer | not null, foreign key 
+|user_id      | integer | not null, foreign key 
 |description. | text    | not null
 |price        | float   | not null
 |amenities    | hash    |
@@ -34,9 +34,9 @@
 |created at   | string  | not null
 |updated at   | string  | not null
 
-* index  on host_id, city, zip_code, country
+* index  on user_id, city, zip_code, country
 * a spot has many bookings
-* a spot belongs to a host
+* a spot belongs to a user (owner)
 
 ## Reviews
 |Column Name| Data Type | Details
