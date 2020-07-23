@@ -1,1 +1,58 @@
 # Schema
+
+## Users
+|Column Name|Data type|Details
+|---------------|-------|-------|
+|id             |integer|not null, primary key
+|email          |string |not null, indexed, unique
+|fname          |string |not null
+|lname          |string |not null
+|password_digest|string |not null
+|session_token  |string |not null, indexed, unique
+|created_at     |string |not null
+|updated_at     |string |not null
+
+* index on email and session_token unique: true
+* a user can have many spots
+* a user can have many bookings
+
+## Spots
+|Column Name  |Data type|Details
+|-------------|---------|-------
+|id           | integer | not null, primary key 
+|host_id      | integer | not null, foreign key 
+|description. | text    | not null
+|price        | float   | not null
+|amenities    | hash    |
+|num_beds.    | integer | not null
+|num_bedrooms | integer | not null
+|max_occupancy| integer | not null
+|address      | string  | not null
+|city         | string  | not null
+|zip code     | integer | not null
+|country      | string  | not null
+|created at   | string  | not null
+|updated at   | string  | not null
+
+* index  on host_id, city, zip_code, country
+* a spot has many bookings
+* a spot belongs to a host
+
+## Reviews
+|Column Name| Data Type | Details
+|-----------|-----------|--------
+|id         | integer   | not null, primary key
+|user_id    | integer   | not null
+|spot_id    | integer   | not null
+|rating     | integer   | not null
+|created at | string    | not null
+|updated at | string    | not null
+
+
+
+
+
+
+
+
+
