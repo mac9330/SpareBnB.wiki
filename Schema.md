@@ -21,7 +21,8 @@
 |-------------|---------|-------
 |id           | integer | not null, primary key 
 |user_id      | integer | not null, foreign key 
-|description. | text    | not null
+|name         | string  | not null
+|description  | text    | not null
 |price        | float   | not null
 |amenities    | hash    |
 |num_beds     | integer | not null
