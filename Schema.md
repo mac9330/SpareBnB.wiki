@@ -47,6 +47,7 @@
 |user_id    | integer   | not null
 |spot_id    | integer   | not null
 |rating     | integer   | not null
+|description| text      | 
 |created at | string    | not null
 |updated at | string    | not null
 
