@@ -44,10 +44,12 @@
     * spot review form
 ###
 
-?? If I want to only allow users who have stayed in a spot to be able to leave reviews how would I accomplish that. 
-[ideas]
-Users column for saving prev spots stayed
-Spot column for saving prev users
+***
+
+* ?? If I want to only allow users who have stayed in a spot to be able to leave reviews how would I accomplish that. 
+    * [ideas]
+      * Users column for saving prev spots stayed
+      * Spot column for saving prev users
 
 
 
