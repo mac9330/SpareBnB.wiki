@@ -54,7 +54,7 @@
 * index on user_id and spot_id 
 * belongs to a spot and a user
 
-## Reservation 
+## Reservations
 |Column Name| Data Type | Details
 |-----------|-----------|--------
 |id         | integer   | not null, primary key
