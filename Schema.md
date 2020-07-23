@@ -27,7 +27,7 @@
 |amenities    | hash    |
 |num_beds     | integer | not null
 |num_bedrooms | integer | not null
-|num_bathrooms| integer | not null
+|num_bathrooms| float   | not null
 |max_occupancy| integer | not null
 |address      | string  | not null
 |city         | string  | not null
