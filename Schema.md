@@ -24,7 +24,7 @@
 |description. | text    | not null
 |price        | float   | not null
 |amenities    | hash    |
-|num_beds.    | integer | not null
+|num_beds     | integer | not null
 |num_bedrooms | integer | not null
 |max_occupancy| integer | not null
 |address      | string  | not null
@@ -48,8 +48,20 @@
 |created at | string    | not null
 |updated at | string    | not null
 
+* index on user_id and spot_id 
+* belongs to a spot and a user
 
-
+## Reservation 
+|Column Name| Data Type | Details
+|-----------|-----------|--------
+|id         | integer   | not null, primary key
+|user_id    | integer   | not null
+|spot_id    | integer   | not null
+|check_in   | datetime  | not null
+|check_out  | datetime  | not null
+|num_guests | integer   | not null
+|created at | string    | not null
+|updated at | string    | not null
 
 
 
