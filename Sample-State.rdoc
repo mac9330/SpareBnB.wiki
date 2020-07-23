@@ -56,8 +56,6 @@
     rental: [],
     reviews: []
   },
-  session: { 
-    currentUserId: 1 
-  }
+  session: { currentUserId: 25 }
 }
 
