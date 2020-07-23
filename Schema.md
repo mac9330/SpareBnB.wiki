@@ -12,9 +12,9 @@
 |created_at     |string |not null
 |updated_at     |string |not null
 
-* index on email and session_token unique: true
-* a user can have many spots
-* a user can have many bookings
+* index on `email` and `session_token unique: true`
+* a `user` can have many `spots`
+* a `user` can have many `bookings`
 
 ## Spots
 |Column Name  |Data type|Details
@@ -36,9 +36,9 @@
 |created at   | string  | not null
 |updated at   | string  | not null
 
-* index  on user_id, city, zip_code, country
-* a spot has many bookings
-* a spot belongs to a user (owner)
+* index  on `user_id`, `city`, `zip_code`, `country`
+* a `spot` has many bookings
+* a `spot` belongs to a `user` (owner)
 
 ## Reviews
 |Column Name| Data Type | Details
@@ -51,8 +51,8 @@
 |created at | string    | not null
 |updated at | string    | not null
 
-* index on user_id and spot_id 
-* belongs to a spot and a user
+* index on `user_id` and `spot_id` 
+* belongs to a `spot` and a `user`
 
 ## Reservations
 |Column Name| Data Type | Details
