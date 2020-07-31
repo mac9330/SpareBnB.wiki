@@ -36,8 +36,10 @@
 |updated at   | string  | not null
 
 * index  on `user_id`, `city`, `zip_code`, `country`
-* a `spot` has many bookings
+* a `spot` can many bookings
 * a `spot` belongs to a `user` (owner)
+* a 'Spot' can many 'Spot_Amenities'
+* a 'Spot' can many 'Amenities' through 'Spot_Amenities'
 
 ## Reviews
 |Column Name| Data Type | Details
@@ -74,6 +76,11 @@
 |created at | string    | not null
 |updated at | string    | not null
 
+* index on `amenity_id` and `spot_id' unique: true`
+* Spot_Amenities belongs to amenities 
+* Spot_Amenities belongs to spots 
+* Spot_Amenties is a many to many joins table between amenities and spot
+
 ## Amenities
 |Column Name| Data Type | Details
 |-----------|-----------|--------
@@ -83,6 +90,8 @@
 |created at | string    | not null
 |updated at | string    | not null
 
+* 'Amenities' has many 'Spot_Amenities'
+* 'Amenities' has many 'Spots' through 'Spot_Amenities'
 
 
 
