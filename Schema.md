@@ -24,7 +24,6 @@
 |name         | string  | not null
 |description  | text    | not null
 |price        | float   | not null
-|amenities    | hash    |
 |num_beds     | integer | not null
 |num_bedrooms | integer | not null
 |num_bathrooms| float   | not null
@@ -65,6 +64,26 @@
 |num_guests | integer   | not null
 |created at | string    | not null
 |updated at | string    | not null
+
+## Spot_Amenities
+|Column Name| Data Type | Details
+|-----------|-----------|--------
+|id         | integer   | not null, primary key
+|amenity_id | integer   | not null
+|spot_id    | integer   | not null
+|created at | string    | not null
+|updated at | string    | not null
+
+## Amenities
+|Column Name| Data Type | Details
+|-----------|-----------|--------
+|id         | integer   | not null, primary key
+|name       | string    | not null
+|icon       | image     | not null
+|created at | string    | not null
+|updated at | string    | not null
+
+
 
 
 
