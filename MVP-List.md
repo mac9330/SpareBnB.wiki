@@ -41,7 +41,7 @@ _An Airbnb clone which allows users to view locations, book vacations, and avoid
 ## 6)	Reviews (2 Days)
 
 ### Star Reviews
-•	Subsequent to their stay, users can rate the property, the renter, and the location
+•	Users can rate the property, the renter, and the location
 
 
 ## 7)	Production Readme (0.5 Days)
